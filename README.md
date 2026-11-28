@@ -22,8 +22,8 @@ You need [Conda](https://www.anaconda.com/docs/getting-started/miniconda/install
 ```bash
 conda create -n IPM python=3.12
 conda activate IPM
-git clone https://github.com/UnaiHarvey/juego-ipm.git
-cd juego-ipm
+git clone https://github.com/UnaiHarvey/mediapipe-fitness-game.git
+cd mediapipe-fitness-game
 pip install -r requirements.txt
 python download_models.py   # downloads the MediaPipe models into models/
 python app.py
