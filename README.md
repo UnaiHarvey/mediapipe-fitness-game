@@ -1,4 +1,4 @@
-# Pose-controlled exercise game
+# MediaPipe Fitness Game
 
 A webcam game where you play with your whole body. The screen asks for a movement, and when you do it you score a point and a new one appears. You have 30 seconds to do as many as you can.
 
