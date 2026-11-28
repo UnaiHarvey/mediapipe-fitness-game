@@ -47,9 +47,6 @@ python app.py
 
 To add a movement, create a class that inherits from `Movimiento`, implement `verificar()` and add it to the `MOVIMIENTOS` list.
 
-## Authors
+## Credits
 
-- [Raúl Uclés Lajara](https://github.com/RaulUclesLajara1): game structure, jump and touch your toes.
-- [Unai Harvey Gutiérrez](https://github.com/UnaiHarvey): squat, raise your arms, raise your knee and full screen mode.
-
-Built on the starter code provided by the course (webcam streaming and MediaPipe setup). Original repository: [RaulUclesLajara1/juego-ipm](https://github.com/RaulUclesLajara1/juego-ipm).
+Built on the starter code provided by the course (webcam streaming and MediaPipe setup).
