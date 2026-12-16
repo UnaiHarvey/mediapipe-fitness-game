@@ -47,6 +47,11 @@ python app.py
 
 To add a movement, create a class that inherits from `Movimiento`, implement `verificar()` and add it to the `MOVIMIENTOS` list.
 
+## Contributors
+
+- Raúl Uclés ([@RaulUclesLajara1](https://github.com/RaulUclesLajara1))
+- Unai Harvey ([@UnaiHarvey](https://github.com/UnaiHarvey))
+
 ## Credits
 
 Built on the starter code provided by the course (webcam streaming and MediaPipe setup).
